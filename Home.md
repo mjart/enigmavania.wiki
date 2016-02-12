@@ -5,16 +5,3 @@ Welcome to the enigmavania wiki!
 [English](https://github.com/mjart/enigmavania/wiki/English)
 
 
-#Controls
->Up - Interact
-
->Down - Crouch
-
->Left/Right - Movement
-
->Z - Jump
-
->X - Attack
-
->Esc - Menu
-
